@@ -1,6 +1,4 @@
 --!strict
--- Spring: critically-damped-ish spring for smooth UI / camera motion.
--- usage: local s = Spring.new(0, 18, 0.8); s.Target = 1; RunService.Heartbeat:Connect(function(dt) x = s:Update(dt) end)
 
 local Spring = {}
 Spring.__index = Spring
@@ -20,7 +18,6 @@ function Spring.new(start: number, speed: number?, damping: number?): Spring
 end
 
 function Spring.Update(self: Spring, dt: number): number
-	-- semi-implicit euler, sub-stepped so big frame spikes stay stable
 	local steps = math.max(1, math.ceil(dt / (1 / 120)))
 	local h = dt / steps
 	local k = self.Speed * self.Speed

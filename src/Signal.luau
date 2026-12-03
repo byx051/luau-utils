@@ -1,5 +1,4 @@
 --!strict
--- Signal: a lightweight, typed event with Connect / Once / Wait / Fire.
 
 export type Connection = { Connected: boolean, Disconnect: (self: Connection) -> () }
 export type Signal<T...> = {
@@ -48,7 +47,6 @@ function Signal:Wait()
 end
 
 function Signal:Fire(...)
-	-- copy so handlers can disconnect while firing
 	for _, fn in table.clone(self._handlers) do
 		task.spawn(fn, ...)
 	end

@@ -1,6 +1,4 @@
 --!strict
--- Tween: one-liner wrapper around TweenService that returns a promise-like awaitable.
--- usage: Tween(frame, 0.3, { Position = UDim2.fromScale(0.5, 0.5) }):Wait()
 
 local TweenService = game:GetService("TweenService")
 

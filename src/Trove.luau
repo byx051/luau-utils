@@ -1,5 +1,4 @@
 --!strict
--- Trove: collect anything that needs cleaning up, then clean it all at once.
 
 local Trove = {}
 Trove.__index = Trove

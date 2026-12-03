@@ -1,10 +1,10 @@
 # luau-utils
 
-small, typed (`--!strict`) luau helpers for roblox. no dependencies — drop the `src` folder into `ReplicatedStorage` or sync it with [rojo](https://rojo.space).
+small, typed (`--!strict`) luau helpers for roblox. no dependencies: drop the `src` folder into `ReplicatedStorage` or sync it with [rojo](https://rojo.space).
 
 | module | what it does |
 |---|---|
-| `Signal` | typed custom events — `Connect`, `Once`, `Wait`, `Fire` |
+| `Signal` | typed custom events: `Connect`, `Once`, `Wait`, `Fire` |
 | `Trove` | track connections / instances / threads and clean them in one call |
 | `Spring` | stable sub-stepped spring for smooth ui + camera motion |
 | `Tween` | one-line `TweenService` wrapper you can `:Wait()` on |
@@ -26,7 +26,6 @@ opened:Connect(function(isOpen)
 end)
 
 opened:Fire(true)
--- later
 trove:Clean()
 ```
 
